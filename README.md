@@ -2,7 +2,6 @@
 
 Este projeto tem como objetivo desenvolver um modelo de **classificação binária** capaz de prever se uma startup tem maior probabilidade de se tornar bem-sucedida ou não. A ideia é auxiliar aceleradoras e investidores a tomarem decisões estratégicas mais eficientes.
 
----
 
 ## 📂 Estrutura do Projeto
 
@@ -11,7 +10,6 @@ Este projeto tem como objetivo desenvolver um modelo de **classificação binár
 - **test.csv** → Dados de teste.
 - **sample_submission.csv** → Exemplo de submissão no formato correto.
 
----
 
 ## 📊 Informações do Dataset
 
@@ -28,7 +26,6 @@ Principais variáveis disponíveis:
 
 **Target:** sucesso ou insucesso da startup (variável binária).
 
----
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -39,7 +36,7 @@ Principais variáveis disponíveis:
 - **Gradient Boosting** → Algoritmo principal de classificação
 - **GridSearchCV** → Busca de hiperparâmetros
 
----
+
 
 ## ⚙️ Pipeline do Modelo
 
@@ -66,7 +63,6 @@ Principais variáveis disponíveis:
    - Matriz de confusão
    - Relatório de classificação
 
----
 
 ## ▶️ Como Executar
 
@@ -86,7 +82,7 @@ Principais variáveis disponíveis:
     jupyter notebook notebook.ipynb
     ```
 
----
+
 
   ## 📈 Resultados Esperados
   
@@ -96,7 +92,7 @@ Principais variáveis disponíveis:
   
   Possibilidade de expansão com outros algoritmos e feature engineering.
   
-  ---
+  
   
   ## 📌 Próximos Passos
   
@@ -104,7 +100,7 @@ Principais variáveis disponíveis:
       
   Criar dashboard para visualização interativa dos resultados.
   
-  ---
+  
   
   ## 👨‍💻 Autor
   
