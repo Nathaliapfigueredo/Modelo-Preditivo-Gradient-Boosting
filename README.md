@@ -3,7 +3,7 @@
 Este projeto tem como objetivo desenvolver um modelo de **classificação binária** capaz de prever se uma startup tem maior probabilidade de se tornar bem-sucedida ou não. A ideia é auxiliar aceleradoras e investidores a tomarem decisões estratégicas mais eficientes.
 
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 - **notebook.ipynb** → Notebook principal com análise, tratamento de dados e modelagem.
 - **train.csv** → Dados de treino (923 linhas, 32 colunas).
@@ -11,7 +11,7 @@ Este projeto tem como objetivo desenvolver um modelo de **classificação binár
 - **sample_submission.csv** → Exemplo de submissão no formato correto.
 
 
-## 📊 Informações do Dataset
+## Informações do Dataset
 
 Principais variáveis disponíveis:
 
@@ -27,7 +27,7 @@ Principais variáveis disponíveis:
 **Target:** sucesso ou insucesso da startup (variável binária).
 
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Python 3.x**
 - **Pandas / NumPy** → Manipulação de dados
@@ -38,7 +38,7 @@ Principais variáveis disponíveis:
 
 
 
-## ⚙️ Pipeline do Modelo
+## Pipeline do Modelo
 
 1. **Pré-processamento:**
    - Tratamento de valores ausentes (`SimpleImputer`).
@@ -64,7 +64,7 @@ Principais variáveis disponíveis:
    - Relatório de classificação
 
 
-## ▶️ Como Executar
+## Como Executar
 
 1. Clone este repositório:
    ```bash
@@ -84,7 +84,7 @@ Principais variáveis disponíveis:
 
 
 
-  ## 📈 Resultados Esperados
+  ## Resultados Esperados
   
   Melhor entendimento dos fatores que influenciam o sucesso de startups.
   
@@ -94,7 +94,7 @@ Principais variáveis disponíveis:
   
   
   
-  ## 📌 Próximos Passos
+  ## Próximos Passos
   
   Comparar Gradient Boosting com outros modelos (XGBoost, Random Forest, etc.).
       
